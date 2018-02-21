@@ -1,6 +1,9 @@
 # Desarrollador: Óscar Devesa Moreno
 
 Programa para calcular el área de un círculo
+
+
+
 '''
 #include <stdio.h>
 #include <math.h>
@@ -17,4 +20,6 @@ void main() {
 
 	system("PAUSE");
 }
+
+
 '''
