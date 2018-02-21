@@ -1,6 +1,7 @@
 //Desarrollador: Javier Redondo Hernando
 El programa calcula la hipotenusa o el cateto de un triangulo.
 Da la opción de hacerlo a partir de dos lados o a partir de un lado y el ángulo.
+
 '''
 //creado por: Javier Redondo Hernando 
 //con este codigo es posible hayar el valor de un lado de un triangulo rectangulo
@@ -131,4 +132,5 @@ void main() {
 	} while (i = 1);//bucle infinito
 	system("pause");
 }
+
 ''' 
