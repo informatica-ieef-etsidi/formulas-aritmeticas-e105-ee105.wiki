@@ -2,64 +2,37 @@
 Este programa permite saber el precio final de un producto dado el precio inicial y la rebaja aplicada.
 '''
 //Paula Arellano
-
 #include<stdio.h>
 
 void main() {
 
 	//ZONA DE DECLARACIÓN DE VARIABLES
 
-	float densidad_liquido;
+	float precio_inicial;
 
-	float masa_cuerpo;
+	int descuento;
 
-	float volumen_cuerpo;
-
-	float gravedad= 9.80665;
-
-	float peso;
-
-	float empuje;
-
-	char fuerza;
-
-	
+	float precio_final;
 
 	//Pedir por teclado los datos
 
-	printf("Indroduce la densidad del liquido (kg/L): \n");
+	printf("Indroduce el precio inicial: \n");
 
-	scanf_s("%f", &densidad_liquido);
+		scanf_s("%f", &precio_inicial);
 
-	printf("Indroduce la masa del cuerpo (kg): \n");
+	printf("Introduce el descuento a aplicar: \n");
 
-	scanf_s("%f", &masa_cuerpo);
+		scanf_s("%d", &descuento);
 
-	printf("Indroduce el volumen del cuerpo (dm^3=L): \n");
+	//Hacer operaciones para indicar precio con la rebaja
 
-	scanf_s("%f", &volumen_cuerpo);
+	precio_final = precio_inicial * (1 - 0.01*descuento);
 
+	// dar como resultado el precio final
 
+	printf("Precio final: %.2f\n", precio_final);
 
-	//Cálculo del peso y del empuje
-
-	peso = masa_cuerpo * gravedad;
-
-	empuje = densidad_liquido * volumen_cuerpo * gravedad;
-
-
-
-	printf("Peso cuerpo: %.2f\n", peso);
-
-	printf("Empuje: %2.f\n", empuje);
-
-
-
-	//Comparación
-
-	fuerza = empuje > peso ? printf("El cuerpo va a flotar \n") : printf("El cuerpo se va a sumergir \n");
-
-	system("PAUSE");	
+	system("PAUSE");
 
 }
 '''
