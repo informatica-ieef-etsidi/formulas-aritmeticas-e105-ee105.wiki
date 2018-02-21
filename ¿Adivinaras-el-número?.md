@@ -2,7 +2,7 @@
 
 Este código ofrece un pequeño juego en el que se calcula un numero de forma aleatoria perteneciente a un intervalo que establece el usuario. Tiene tres niveles de dificultad.
 
-´´´
+```
 #include<stdio.h>
 
 i = 1;
@@ -121,4 +121,4 @@ void main() {
 		} 
 	} while (i = 1);
 }
-´´´
+```
