@@ -1,8 +1,9 @@
 # Desarrollador: Óscar Devesa Moreno
 
-#include <stdio.h>
-#include <math.h>
-#define Pi 3.14159
+
+include <stdio.h>
+include <math.h>
+define Pi 3.14159
 
 void main() {
 	float r, c;
