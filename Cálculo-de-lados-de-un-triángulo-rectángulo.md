@@ -2,7 +2,7 @@
 El programa calcula la hipotenusa o el cateto de un triangulo.
 Da la opción de hacerlo a partir de dos lados o a partir de un lado y el ángulo.
 
-'''
+
 #include<stdio.h>
 #include<math.h>
 i = 1;
@@ -129,4 +129,3 @@ void main() {
 	system("pause");
 }
 
-''' 
