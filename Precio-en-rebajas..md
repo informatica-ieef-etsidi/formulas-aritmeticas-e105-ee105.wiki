@@ -1,4 +1,5 @@
-//Desarrollador: Paula Arellano
+//Desarrollador: Paula Arellano;
+
 Este programa permite saber el precio final de un producto dado el precio inicial y la rebaja aplicada.
 '''
 //Paula Arellano
