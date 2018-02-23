@@ -1,19 +1,17 @@
 
 //Autor: Angel Molina 
+
 #include <stdio.h>
 
 void main() {
-   
-	// OPERACIONES LOGICAS 
+
+
+	// OPERACIONES LOGICAS
 	float nota ;
 	char codigo;
-	//printf("A= aprobado, S= suspenso\n");
 	printf("  Pon tu nota\n");
 	scanf_s("%f", &nota);
-	//codigo = nota >= 5.0 ? 'A' : 'S';
-	//printf("Nota academica: %c\n", codigo);
-	//otra forma
-	 if (nota < 4 && nota >= 0) {
+		 if (nota < 4 && nota >= 0) {
 		printf("SUSPENSO\n");
 	 }
 	if (nota >=4  && nota <5) {
@@ -34,4 +32,3 @@ void main() {
 	system("pause");
 
 }
-
