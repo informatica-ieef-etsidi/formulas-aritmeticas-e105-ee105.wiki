@@ -1,8 +1,9 @@
+
+//Autor: Angel Molina 
 #include <stdio.h>
 
 void main() {
-
-      //Autor: Angel Molina
+   
 	// OPERACIONES LOGICAS 
 	float nota ;
 	char codigo;
